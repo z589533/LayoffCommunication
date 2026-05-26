@@ -1,6 +1,6 @@
 ---
 name: china-labor-separation
-description: Guides China mainland employees through layoff and labor disputes—one-click 维权/小作文/起诉文案, Lark/Feishu evidence export and analysis, N/N+1/2N negotiation, arbitration prep. Use for 裁员、被裁、一键维权、一键小作文、一键起诉、采集飞书、采集lark、飞书证据、劳动仲裁、N+1、协商解除.
+description: Guides China mainland employees through layoff and labor disputes—one-click 维权/小作文/起诉文案, Lark/Feishu evidence export and analysis, N/N+1/2N negotiation, arbitration prep. Use in Cursor or Claude Code (/china-labor-separation). Triggers 裁员、被裁、一键维权、一键小作文、一键起诉、采集飞书、采集lark、劳动仲裁、N+1、协商解除.
 ---
 
 # 中国大陆离职/裁员谈判助手
