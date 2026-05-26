@@ -1,0 +1,20 @@
+# 本地隐私 — 切勿提交
+profile.yaml
+.env
+*.env.local
+
+# 飞书导出与自动报告（含聊天记录）
+lark_export/*
+!lark_export/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
